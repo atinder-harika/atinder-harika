@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Atinder Singh Hari. Backend developer who ships AI features. Toronto, Sheridan '26, available January 2027." src="assets/banner-light.svg" width="100%">
+  <img alt="Atinder Singh Hari. Backend developer who ships AI features. Toronto, Looking for full-time roles" src="assets/banner-light.svg" width="100%">
 </picture>
 
 ### Proof

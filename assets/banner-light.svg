@@ -18,6 +18,6 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#d0d7de"/>
 <text x="64" y="86" class="name">Atinder Singh Hari</text>
 <text x="64" y="126" class="role">Backend developer who ships AI features</text>
-<text x="64" y="162" class="meta">Toronto · Sheridan '26 · Available January 2027</text>
+<text x="64" y="162" class="meta">Toronto · Looking for full-time roles</text>
 <rect x="64" y="190" width="52" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="90" y="210" text-anchor="middle" class="chip">Java</text><rect x="126" y="190" width="113" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="183" y="210" text-anchor="middle" class="chip">Spring Boot</text><rect x="249" y="190" width="104" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="301" y="210" text-anchor="middle" class="chip">PostgreSQL</text><rect x="363" y="190" width="70" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="398" y="210" text-anchor="middle" class="chip">Docker</text><rect x="443" y="190" width="44" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="464" y="210" text-anchor="middle" class="chip">AWS</text><rect x="496" y="190" width="70" height="30" rx="15" fill="#eaeef2" stroke="#d0d7de"/><text x="531" y="210" text-anchor="middle" class="chip">Python</text>
 </svg>
